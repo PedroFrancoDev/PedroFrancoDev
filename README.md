@@ -76,8 +76,9 @@ Se a tua empresa procura alguém que não inventa desculpas, mas apresenta solu�
 | | Projecto | Descrição |
 |---|---|---|
 | 01 | **Vuka** — *3º Lugar Hackathon Angotic 2026* | Marketplace de marketing digital com IA que conecta empreendedores a influenciadores. Desenvolvido a solo — UI, app e backend. Flutter · Firebase · Google AI |
-| 02 | **Zuri** | Marketplace de moda para o mercado africano com chatbot NLP, compra partilhada e programa de recompensas. Responsável pelo ciclo completo de releases iOS e Android. Flutter · BLoC · Firebase |
-| 03 | **Teatro José Lúcio da Silva** | App oficial de um teatro em Portugal. Único desenvolvedor mobile — arquitectura, integrações REST, CI/CD e publicação nas duas stores. Flutter · Clean Architecture |
+| 02 | **Cibersegurança** — *3.º Lugar - AfricaCERT & SADC Cyber Drill 2026* | Marketplace de marketing digital com IA que conecta empreendedores a influenciadores. Desenvolvido a solo — UI, app e backend. Flutter · Firebase · Google AI |
+| 03 | **Zuri** | Marketplace de moda para o mercado africano com chatbot NLP, compra partilhada e programa de recompensas. Responsável pelo ciclo completo de releases iOS e Android. Flutter · BLoC · Firebase |
+| 04 | **Teatro José Lúcio da Silva** | App oficial de um teatro em Portugal. Único desenvolvedor mobile — arquitectura, integrações REST, CI/CD e publicação nas duas stores. Flutter · Clean Architecture |
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=1e3a8a&height=120&section=footer" width="100%"/>
